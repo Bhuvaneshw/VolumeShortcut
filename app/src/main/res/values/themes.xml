@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VolumeShortcuts" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.VolumeShortcuts.Dialog" parent="android:Theme.DeviceDefault.Light.Dialog.NoActionBar" />
+</resources>

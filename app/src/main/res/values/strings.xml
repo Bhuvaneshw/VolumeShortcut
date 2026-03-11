@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Volume Shortcuts</string>
+    <string name="shortcut_label">Show Volume Bar</string>
+</resources>
